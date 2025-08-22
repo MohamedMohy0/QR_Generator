@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/QR_Generator/static/css/main.a73b25ef.css",
+    "main.js": "/QR_Generator/static/js/main.d0da0792.js",
+    "static/js/453.962b4158.chunk.js": "/QR_Generator/static/js/453.962b4158.chunk.js",
+    "index.html": "/QR_Generator/index.html",
+    "main.a73b25ef.css.map": "/QR_Generator/static/css/main.a73b25ef.css.map",
+    "main.d0da0792.js.map": "/QR_Generator/static/js/main.d0da0792.js.map",
+    "453.962b4158.chunk.js.map": "/QR_Generator/static/js/453.962b4158.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a73b25ef.css",
+    "static/js/main.d0da0792.js"
+  ]
+}
